@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+    font-family: 'Cairo';
+    src: url('../fonts/Cairo/static/Cairo-Regular.ttf');
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+}
